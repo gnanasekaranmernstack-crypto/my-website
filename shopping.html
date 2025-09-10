@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping</title>
+        <!-- external css link -->
+    <link rel="stylesheet" href="shopping.css">
+    <!-- font answome link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- header start -->
+    <div class="header">
+        <h1>G farm's</h1>
+        <ul>
+            <li><a href="index.html"><i class="fa fa-home"></i> Home</a></li>
+            <li><a href="farmequipments.html"><i class="fa-solid fa-tractor"></i> Farming Equipements</a></li>
+            <li><a href="shopping.html"><i class="fa fa-cart-shopping"></i> Shopping</a></li>
+            <li><a href="contactus.html"><i class="fa fa-phone"></i> Contact us</a></li>
+        </ul>
+    </div><br>
+    <!-- header end -->
+    <!-- content start -->
+    <div class="content">
+        <div>
+            <h1>Rice</h1>
+            <img src="rice-01.jpg" alt="rice"><br><br>
+            <button onclick="rice()">Buy Now</button><br><br>
+        </div>
+        <div>
+            <h1>Millets</h1>
+            <img src="millets-01.jpg" alt="millets"><br><br>
+            <button onclick="millets()">Buy Now</button><br><br>
+        </div>
+        <div>
+            <h1>Vegetables</h1>
+            <img src="vegetables-01.jpg" alt="vegetables"><br><br>
+            <button onclick="vegetables()">Buy Now</button><br><br>
+        </div>
+        <div>
+            <h1>Fruits</h1>
+            <img src="fruits-01.jpg" alt="fruits"><br><br>
+            <button onclick="fruits()">Buy Now</button><br><br>
+        </div>
+        <div>
+            <h1>Dairy Products</h1>
+            <img src="dairy-01.jpg" alt="dairy-products"><br><br>
+            <button onclick="dairyProducts()">Buy Now</button><br><br>
+        </div>
+        <div>
+            <h1>Meats</h1>
+            <img src="meat-01.jpg" alt="meats"><br><br>
+            <button onclick="meats()">Buy Now</button><br><br>
+        </div>
+    </div><br>
+    <!-- content end -->
+    <!-- footer start -->
+     <div class="footer">
+        <marquee>
+            <p> &copy; 2025 G farm's company, All rights reserved.</p>
+        </marquee>
+     </div>
+    <!-- footer end -->
+</body>
+<script>
+    // rice button function
+    function rice(){
+        window.location.href="rice.html";
+    }
+    // millets button function
+    function millets(){
+        window.location.href="millets.html";
+    }
+    // vegetables button function
+    function vegetables(){
+        window.location.href="vegetables.html";
+    }
+    // fruits button function
+    function fruits(){
+        window.location.href="fruits.html";
+    }
+    // dairy button function
+    function dairyProducts(){
+        window.location.href="dairy.html";
+    }
+    // meat button function
+    function meats(){
+        window.location.href="meat.html";
+    }
+</script>
+</html>

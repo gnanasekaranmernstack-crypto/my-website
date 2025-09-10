@@ -1,0 +1,415 @@
+/* Ultra wide responsive start */
+@media (max-width: 2560px) {
+     body{
+        background-color: none;
+        background-image: url(bg-vegetables-01.png);
+        background-attachment: fixed;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    /* header css start */
+    .header {
+        background: transparent;
+        color: black;
+        padding: 5px;
+        font-size: large;
+        font-weight: bold;
+    }
+    .header ul {
+        list-style: none;
+        display: flex;
+        gap: 650px;
+    }
+    .header a{
+        text-decoration: none;
+        color: black;
+    }
+    /* header css end */
+    /* content css start */
+    .content{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .content div {
+        border: 2px solid gray;
+        border-radius: 20px;
+        width: 350px;
+        margin-top: 1%;
+        margin-bottom: 1%;
+        margin-right: auto;
+        margin-left: auto;
+        height: auto;
+        text-align: center;
+        justify-content: center;
+        font-size: larger;
+        transition: transform 1ms ;
+    }
+    .content div:hover{
+        transform: scale(1.05);
+    }
+    .content img {
+        width: 300px;
+        height: 300px;
+        padding: 1px;
+        border-radius: 20px;
+        float: none;
+    }
+    .content p{
+        font-weight: bold;
+    }
+    .content select{
+        background: transparent;
+        font-size: large;
+    }
+    .content button{
+        background-color: green;
+        color: white;
+        border-radius: 10px;
+        font-size: large;
+        cursor: pointer;
+    }
+    /* content css end */
+    /* footer css start */
+    .footer {
+        background: #000;
+        color: white;
+        text-align: center;
+        box-shadow: 5px 4px 3px gray;
+        margin-top: 40%;
+    }
+    /* footer css end */
+}
+/* Ultra wide responsive end */
+/* desktop responsive start */
+@media (max-width: 1440px) {
+     body{
+        background-color: none;
+        background-image: url(bg-vegetables-01.png);
+        background-attachment: fixed;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    /* header css start */
+    .header {
+        background: transparent;
+        color: black;
+        padding: 5px;
+        font-size: large;
+        font-weight: bold;
+    }
+    .header ul {
+        list-style: none;
+        display: flex;
+        gap: 260px;
+    }
+    .header a{
+        text-decoration: none;
+        color: black;
+    }
+    /* header css end */
+    /* content css start */
+    .content{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .content div {
+        border: 2px solid gray;
+        border-radius: 20px;
+        width: 300px;
+        margin-top: 1%;
+        margin-bottom: 1%;
+        margin-right: auto;
+        margin-left: auto;
+        height: auto;
+        text-align: center;
+        justify-content: center;
+        font-size: larger;
+        transition: transform 1ms ;
+    }
+    .content div:hover{
+        transform: scale(1.05);
+    }
+    .content img {
+        width: 250px;
+        height: 250px;
+        padding: 1px;
+        border-radius: 20px;
+        float: none;
+    }
+    .content p{
+        font-weight: bold;
+    }
+    .content select{
+        background: transparent;
+        font-size: large;
+    }
+    .content button{
+        background-color: green;
+        color: white;
+        border-radius: 10px;
+        font-size: large;
+        cursor: pointer;
+    }
+    /* content css end */
+    /* footer css start */
+    .footer {
+        background: #000;
+        color: white;
+        text-align: center;
+        margin-top: 0px;
+    }
+    /* footer css end */
+}
+/* desktop responsive end */
+/* laptop responsive start */
+@media (max-width: 1024px) {
+    body{
+        background-color: none;
+        background-image: url(bg-vegetables-01.png);
+        background-attachment: fixed;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    /* header css start */
+    .header {
+        background: transparent;
+        color: black;
+        padding: 5px;
+        font-size: large;
+        font-weight: bold;
+    }
+    .header ul {
+        list-style: none;
+        display: flex;
+        gap: 150px;
+    }
+    .header a{
+        text-decoration: none;
+        color: black;
+    }
+    /* header css end */
+    /* content css start */
+    .content{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .content div {
+        border: 2px solid gray;
+        border-radius: 20px;
+        width: 300px;
+        margin-top: 1%;
+        margin-bottom: 1%;
+        margin-right: auto;
+        margin-left: auto;
+        height: auto;
+        text-align: center;
+        justify-content: center;
+        font-size: larger;
+        transition: transform 1ms ;
+    }
+    .content div:hover{
+        transform: scale(1.05);
+    }
+    .content img {
+        width: 250px;
+        height: 250px;
+        padding: 1px;
+        border-radius: 20px;
+        float: none;
+    }
+    .content p{
+        font-weight: bold;
+    }
+    .content select{
+        background: transparent;
+        font-size: large;
+    }
+    .content button{
+        background-color: green;
+        color: white;
+        border-radius: 10px;
+        font-size: large;
+        cursor: pointer;
+    }
+    /* content css end */
+    /* footer css start */
+    .footer {
+        background: #000;
+        color: white;
+        text-align: center;
+        margin-top: 0px;
+    }
+    /* footer css end */
+}
+/* laptop responsive end */
+/* tablet responsive start */
+@media (max-width: 768px) {
+    body{
+        background-color: none;
+        background-image: url(bg-vegetables-01.png);
+        background-attachment: fixed;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    /* header css start */
+    .header {
+        background: transparent;
+        color: black;
+        padding: 5px;
+        font-size: large;
+        font-weight: bold;
+    }
+    .header ul {
+        list-style: none;
+        display: flex;
+        gap: 70px;
+    }
+    .header a{
+        text-decoration: none;
+        color: black;
+    }
+    /* header css end */
+    /* content css start */
+    .content{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .content div {
+        border: 2px solid gray;
+        border-radius: 20px;
+        width: 250px;
+        margin-top: 1%;
+        margin-bottom: 1%;
+        margin-right: auto;
+        margin-left: auto;
+        height: auto;
+        text-align: center;
+        justify-content: center;
+        font-size: larger;
+        transition: transform 1ms ;
+    }
+    .content div:hover{
+        transform: scale(1.05);
+    }
+    .content img {
+        width: 200px;
+        height: 200px;
+        padding: 1px;
+        border-radius: 20px;
+        float: none;
+    }
+    .content p{
+        font-weight: bold;
+    }
+    .content select{
+        background: transparent;
+        font-size: large;
+    }
+    .content button{
+        background-color: green;
+        color: white;
+        border-radius: 10px;
+        font-size: large;
+        cursor: pointer;
+    }
+    /* content css end */
+    /* footer css start */
+    .footer {
+        background: #000;
+        color: white;
+        text-align: center;
+        margin-top: 0px;
+    }
+    /* footer css end */
+}
+/* tablet responsive end */
+/* mobile responsive start */
+@media (min-width: 320px) and (max-width: 767px) {
+    body{
+        background-color: lightgreen;
+        background-image: none;
+        background-attachment: fixed;
+        background-position: cover;
+        background-repeat: no-repeat;
+    }
+    /* header css start */
+    .header {
+        background: #000;
+        color: white;
+        padding: 0px;
+        box-shadow: 5px 4px 3px gray;
+        font-size: large;
+        font-weight: bold;
+    }
+    .header ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 5px;
+    }
+    .header a{
+        text-decoration: none;
+        color: white;
+    }
+    /* header css end */
+    /* content css start */
+    .content{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        font-size: larger;
+    }
+    .content div {
+        border: 2px solid gray;
+        border-radius: 20px;
+        width: 300px;
+        margin-top: 1%;
+        margin-bottom: 1%;
+        margin-right: auto;
+        margin-left: auto;
+        height: auto;
+        text-align: center;
+        justify-content: center;
+        font-size: larger;
+        transition: transform 1ms ;
+    }
+    .content div:hover{
+        transform: scale(1.05);
+    }
+    .content img {
+        width: 200px;
+        height: 200px;
+        padding: 1px;
+        border-radius: 20px;
+        float: none;
+    }
+    .content p{
+        font-weight: bold;
+    }
+    .content select{
+        background: transparent;
+        font-size: large;
+    }
+    .content button{
+        background-color: green;
+        color: white;
+        border-radius: 10px;
+        font-size: large;
+        cursor: pointer;
+    }
+    /* content css end */
+    /* footer css start */
+    .footer {
+        background: #000;
+        color: white;
+        text-align: center;
+        margin-top: 0px;
+    }
+    /* footer css end */
+}
+/* mobile responsive end */
